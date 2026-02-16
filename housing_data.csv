@@ -1,0 +1,27 @@
+Price,City,Bedrooms,Bathrooms,Area_sqft
+120000,New York,2,1,850
+250000,Los Angeles,3,2,1200
+180000,Chicago,3,2,1100
+950000,New York,5,4,3500
+400000,Houston,4,3,2000
+150000,Phoenix,2,1,900
+220000,Chicago,3,2,1150
+300000,Los Angeles,4,3,1800
+175000,Houston,3,2,1400
+125000,Phoenix,2,1,800
+850000,New York,4,3,3200
+275000,Chicago,3,2,1300
+500000,Los Angeles,4,3,2500
+160000,Houston,2,1,950
+140000,Phoenix,2,1,870
+600000,New York,4,3,2800
+210000,Chicago,3,2,1250
+320000,Los Angeles,4,3,1900
+155000,Houston,2,1,980
+130000,Phoenix,2,1,820
+1200000,New York,6,5,4500
+700000,Los Angeles,5,4,3000
+260000,Chicago,3,2,1350
+190000,Houston,3,2,1500
+145000,Phoenix,2,1,880
+
